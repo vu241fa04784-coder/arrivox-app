@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "_id": "d92aa5c87815b2e568675088",
+      "username": "sreeram",
+      "fullName": "king",
+      "bio": "king",
+      "passwordHash": "$2b$10$LPUZVrS8/8.BGt6vqzHcS.DGQVL4DdzHyveJzCnAgzzJNChXbG8IS",
+      "profilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "followers": [
+        "c84d7ee72768bd53e0e4a4a2"
+      ],
+      "following": [],
+      "savedPosts": [],
+      "createdAt": "2026-05-26T05:52:13.726Z"
+    },
+    {
+      "_id": "c84d7ee72768bd53e0e4a4a2",
+      "username": "ravindra@gmail.com",
+      "fullName": "ravindra",
+      "bio": "Arrivox User",
+      "passwordHash": "$2b$10$36JQpul5r.veNBPtdU95TeorhbtqcuDqX4SAp.SXSy22B/aYbbCv.",
+      "profilePic": "/uploads/profilePic-1779775887434-699026255.png",
+      "followers": [],
+      "following": [
+        "d92aa5c87815b2e568675088"
+      ],
+      "savedPosts": [],
+      "createdAt": "2026-05-26T06:02:29.902Z"
+    }
+  ],
+  "posts": [
+    {
+      "_id": "20c98619d82cde66d93bf253",
+      "userId": "d92aa5c87815b2e568675088",
+      "username": "sreeram",
+      "profilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "images": [
+        "/uploads/images-1779774786040-160388370.jpg"
+      ],
+      "caption": "Captured on Arrivox Snap camera using Midnight Noir filter! ✨",
+      "likes": [
+        "d92aa5c87815b2e568675088"
+      ],
+      "comments": [],
+      "createdAt": "2026-05-26T05:53:06.144Z"
+    },
+    {
+      "_id": "96c9f85e62f6dcc4f38294ca",
+      "userId": "c84d7ee72768bd53e0e4a4a2",
+      "username": "ravindra@gmail.com",
+      "profilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "images": [
+        "/uploads/images-1779775769618-608395231.jpg"
+      ],
+      "caption": "Captured on Arrivox Snap camera using Midnight Noir filter! ✨",
+      "likes": [],
+      "comments": [],
+      "createdAt": "2026-05-26T06:09:29.728Z"
+    },
+    {
+      "_id": "ca9ea4cd4ec255f859440155",
+      "userId": "c84d7ee72768bd53e0e4a4a2",
+      "username": "ravindra@gmail.com",
+      "profilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "images": [
+        "/uploads/images-1779775809023-982742026.jpg"
+      ],
+      "caption": "Captured on Arrivox Snap camera using Golden Sunset filter! ✨",
+      "likes": [],
+      "comments": [],
+      "createdAt": "2026-05-26T06:10:09.102Z"
+    },
+    {
+      "_id": "8250784d19c4f503dfd99ac4",
+      "userId": "c84d7ee72768bd53e0e4a4a2",
+      "username": "ravindra@gmail.com",
+      "profilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "images": [
+        "/uploads/images-1779775837771-953399656.jpg"
+      ],
+      "caption": "Captured on Arrivox Snap camera using Cyber Lime filter! ✨",
+      "likes": [],
+      "comments": [],
+      "createdAt": "2026-05-26T06:10:37.866Z"
+    }
+  ],
+  "stories": [],
+  "messages": [
+    {
+      "_id": "efd4206ef3020357edaaae8e",
+      "senderId": "d92aa5c87815b2e568675088",
+      "receiverId": "c84d7ee72768bd53e0e4a4a2",
+      "text": "hiiii",
+      "seen": false,
+      "createdAt": "2026-05-26T06:29:25.344Z"
+    }
+  ],
+  "notifications": [
+    {
+      "_id": "df39aacc16216e63dacd9bc3",
+      "senderId": "c84d7ee72768bd53e0e4a4a2",
+      "senderUsername": "ravindra@gmail.com",
+      "senderProfilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "receiverId": "d92aa5c87815b2e568675088",
+      "type": "follow",
+      "text": "ravindra@gmail.com started following you",
+      "seen": false,
+      "createdAt": "2026-05-26T06:02:44.481Z"
+    },
+    {
+      "_id": "d1db5cdd3cfeef483f1f999b",
+      "senderId": "d92aa5c87815b2e568675088",
+      "senderUsername": "sreeram",
+      "senderProfilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "receiverId": "c84d7ee72768bd53e0e4a4a2",
+      "type": "message",
+      "postId": "efd4206ef3020357edaaae8e",
+      "text": "New message from sreeram: hiiii",
+      "seen": false,
+      "createdAt": "2026-05-26T06:29:25.346Z"
+    }
+  ]
+}

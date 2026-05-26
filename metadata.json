@@ -1,0 +1,6 @@
+{
+  "name": "Arrivox",
+  "description": "A feature-rich, full-stack social media platform modeled like Instagram with a modern 3D dark UI, stories, real private chats, posts, likes, comments, and notification system.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
